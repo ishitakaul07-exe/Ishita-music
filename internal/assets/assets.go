@@ -5,5 +5,5 @@ import _ "embed"
 
 // DP is the bot's profile picture, also used on the home screen.
 //
-//go:embed dp.jpg
+//go:embed dp-1.jpg
 var DP []byte
