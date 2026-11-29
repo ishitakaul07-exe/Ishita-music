@@ -29,14 +29,14 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/core/ytdlp"
-	engine "github.com/kustbots/kustmusic/internal/playapi/app"
-	"github.com/kustbots/kustmusic/internal/playapi/config"
-	"github.com/kustbots/kustmusic/internal/playrouter"
-	"github.com/kustbots/kustmusic/internal/queue"
-	"github.com/kustbots/kustmusic/internal/store"
-	"github.com/kustbots/kustmusic/internal/telegram"
-	"github.com/kustbots/kustmusic/internal/ytapi"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/core/ytdlp"
+engine "github.com/ishitakaul07-exe/Ishita-music/internal/playapi/app"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/config"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playrouter"
+"github.com/ishitakaul07-exe/Ishita-music/internal/queue"
+"github.com/ishitakaul07-exe/Ishita-music/internal/store"
+"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
+"github.com/ishitakaul07-exe/Ishita-music/internal/ytapi"
 )
 
 type App struct {
