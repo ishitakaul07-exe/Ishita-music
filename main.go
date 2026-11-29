@@ -232,7 +232,7 @@ func main() {
 	// retries on a closed port and a slow boot would pile up a backlog.
 	go app.restoreQueues()
 
-	log.Info("kust-music-bot starting", "port", port)
+	log.Info("ishita-music-bot starting", "port", port)
 	if err := http.ListenAndServe(":"+port, nil); err != nil {
 		log.Error("server exited", "err", err)
 		os.Exit(1)
