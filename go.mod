@@ -1,4 +1,4 @@
-module github.com/kustbots/kustmusic
+module github.com/ishitakaul07-exe/Ishita-music
 
 go 1.25.0
 
