@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/core/playback"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/core/playback"
 )
 
 func writeJSON(w http.ResponseWriter, status int, body map[string]any) {
