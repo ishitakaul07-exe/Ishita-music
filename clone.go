@@ -10,8 +10,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/store"
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/store"
+"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 // Clone bots: anyone can hand this bot a BotFather token with /clone and get
