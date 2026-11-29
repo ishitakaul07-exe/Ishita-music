@@ -11,11 +11,11 @@ import (
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
 
-	"github.com/kustbots/kustmusic/internal/core/genwait"
-	"github.com/kustbots/kustmusic/internal/core/playback"
-	"github.com/kustbots/kustmusic/internal/playapi/idle"
-	"github.com/kustbots/kustmusic/internal/playapi/notify"
-	"github.com/kustbots/kustmusic/internal/playapi/vc"
+"github.com/ishitakaul07-exe/Ishita-music/internal/core/genwait"
+"github.com/ishitakaul07-exe/Ishita-music/internal/core/playback"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/idle"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/notify"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/vc"
 )
 
 type Server struct {
