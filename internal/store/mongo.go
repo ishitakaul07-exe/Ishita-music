@@ -24,7 +24,7 @@ func dbName() string {
 	if v := os.Getenv("MONGO_DB"); v != "" {
 		return v
 	}
-	return "kustmusic"
+	return "ishitamusic"
 }
 
 type Store struct {
