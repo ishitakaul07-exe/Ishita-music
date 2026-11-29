@@ -1,6 +1,6 @@
 package main
 
-import "github.com/kustbots/kustmusic/internal/telegram"
+import "github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 
 // botCommands is the "/" menu Telegram shows when someone types a slash.
 //
