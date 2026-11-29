@@ -1,23 +1,11 @@
-// Package app runs the playback engine: the HTTP API the bot calls, the voice
-// assistant, and the idle sweeper.
-package app
-
-import (
-	"context"
-	"log"
-	"log/slog"
-	"math/rand"
-	"net/http"
-	"time"
-
-	"github.com/kustbots/kustmusic/internal/core/genwait"
-	"github.com/kustbots/kustmusic/internal/core/playback"
-	"github.com/kustbots/kustmusic/internal/core/vc"
-	"github.com/kustbots/kustmusic/internal/playapi/config"
-	"github.com/kustbots/kustmusic/internal/playapi/httpapi"
-	"github.com/kustbots/kustmusic/internal/playapi/idle"
-	"github.com/kustbots/kustmusic/internal/playapi/notify"
-	localvc "github.com/kustbots/kustmusic/internal/playapi/vc"
+// "github.com/ishitakaul07-exe/Ishita-music/internal/core/genwait"
+"github.com/ishitakaul07-exe/Ishita-music/internal/core/playback"
+"github.com/ishitakaul07-exe/Ishita-music/internal/core/vc"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/config"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/httpapi"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/idle"
+"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/notify"
+localvc "github.com/ishitakaul07-exe/Ishita-music/internal/playapi/vc"
 )
 
 // Start brings the playback engine up and returns. Its HTTP server listens
