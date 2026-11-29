@@ -51,8 +51,8 @@ It asks for the account's phone number and the login code. Run one session strin
 
 Run it
 
-git clone https://github.com/kustbots/kustmusic
-cd kustmusic
+git clone https://github.com/ishitakaul07-exe/Ishita-music
+cd Ishita-music
 cp .env.example .env      # fill in BOT_TOKEN, API_ID, API_HASH, ASSISTANT_SESSION
 docker compose up --build
 
