@@ -1,4 +1,4 @@
-Ishita music
+💜 Ishita music
 
 A Telegram music bot that plays songs into group voice chats. It is one program: the bot, the playback engine and the downloader all run in a single process, so there is no separate playback API to host. Songs are found and downloaded with yt-dlp.
 
