@@ -1,4 +1,4 @@
-// kust-music-bot is the Go rewrite of main-music-rx: /start, /play, /skip,
+// ishita-music-bot is the Go rewrite of main-music-rx: /start, /play, /skip,
 // /stop, /pause, /resume, /queue, /playlist (MongoDB-backed, same
 // database/collections as the Python bot), admin moderation (/ban /unban
 // /kick /mute /unmute /tmute), /prime (premium users, overriding to a
