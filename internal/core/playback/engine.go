@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/core/genwait"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/core/genwait"
 )
 
 // VoiceCaller is the small surface the engine needs from the voice-call
