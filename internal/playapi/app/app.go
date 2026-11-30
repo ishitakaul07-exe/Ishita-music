@@ -1,15 +1,26 @@
-// "github.com/ishitakaul07-exe/Ishita-music/internal/core/genwait"
-"github.com/ishitakaul07-exe/Ishita-music/internal/core/playback"
-"github.com/ishitakaul07-exe/Ishita-music/internal/core/vc"
-"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/config"
-"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/httpapi"
-"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/idle"
-"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/notify"
-localvc "github.com/ishitakaul07-exe/Ishita-music/internal/playapi/vc"
+package app
+
+import (
+	"context"
+	"log"
+	"log/slog"
+	"math/rand"
+	"net/http"
+	"time"
+
+	"github.com/ishitakaul07-exe/Ishita-music/internal/core/genwait"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/core/playback"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/core/vc"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/config"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/httpapi"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/idle"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/playapi/notify"
+	localvc "github.com/ishitakaul07-exe/Ishita-music/internal/playapi/vc"
 )
 
 // Start brings the playback engine up and returns. Its HTTP server listens
 // on 127.0.0.1 only, for the bot in the same process. dl fetches audio.
+
 func Start(cfg config.Config, dl playback.Downloader) {
 	dyn := localvc.NewDynamic(localvc.NewStub())
 	var voice localvc.Caller = dyn
