@@ -14,7 +14,7 @@ import (
 	"time"
 
 	"github.com/ishitakaul07-exe/Ishita-music/internal/assets"
-"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 const maxTitleLen = 20
@@ -244,18 +244,17 @@ func buildHomeScreen(userLink string) (string, telegram.InlineKeyboard) {
 	)
 
 	kb := telegram.InlineKeyboard{
-		{{Text: "➕ " + toBoldUnicode("Add Me To Your Group"), URL: addToGroupURL, Style: telegram.StyleSuccess}},
-		{
-			{Text: "❓ " + toBoldUnicode("Commands & Help"), CallbackData: "show_help", Style: telegram.StylePrimary},
-			{Text: "💬 " + toBoldUnicode("Community"), URL: communityURL},
-		},
-		{
-			{Text: "🛟 " + toBoldUnicode("Support"), URL: supportURL},
-			{Text: "📢 " + toBoldUnicode("Updates"), URL: updatesURL},
-		},
-		{{Text: "⭐ " + toBoldUnicode("Open Source"), URL: githubURL}},
-	}
-	return caption, kb
+	{{Text: "➕ " + toBoldUnicode("Add Me To Your Group"), URL: addToGroupURL, Style: telegram.StyleSuccess}},
+	{
+		{Text: "❓ " + toBoldUnicode("Commands & Help"), CallbackData: "show_help", Style: telegram.StylePrimary},
+		{Text: "💬 " + toBoldUnicode("Community"), URL: communityURL},
+	},
+	{
+		{Text: "🛟 " + toBoldUnicode("Support"), URL: supportURL},
+		{Text: "📢 " + toBoldUnicode("Updates"), URL: updatesURL},
+	},
+}
+return caption, kb
 }
 
 // randomTip mirrors random_tip: a tip line ~40% of the time, else "". Only
