@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 // Promo pacing. These are deliberately conservative — a promo that shows
