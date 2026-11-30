@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 // Playback controls are admin-only. Anyone can queue a song; only admins
