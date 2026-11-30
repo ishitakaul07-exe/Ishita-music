@@ -17,10 +17,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/amarnathcjd/gogram/telegram"
+		"github.com/amarnathcjd/gogram/telegram"
 
 	"github.com/ishitakaul07-exe/Ishita-music/internal/core/vc/ntgcalls"
-	_ _ "github.com/ishitakaul07-exe/Ishita-music/internal/core/vc/ntgcallscompat" // links the glibc __dn_expand/__res_nquery shim libntgcalls.a needs
+	_ "github.com/ishitakaul07-exe/Ishita-music/internal/core/vc/ntgcallscompat"
 )
 
 // connectWaitTimeout bounds how long connectCall waits for the
