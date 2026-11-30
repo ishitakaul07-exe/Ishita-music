@@ -10,8 +10,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/playrouter"
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/playrouter"
+"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 // presenceTTL is how long a confirmed "the assistant is in this group"
