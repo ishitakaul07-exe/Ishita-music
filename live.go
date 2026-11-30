@@ -6,9 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
-
 // liveProbeTimeout bounds each server probe in /live. Every server is
 // probed concurrently, so this is roughly the whole command's worst case —
 // short enough that one wedged server cannot leave the owner staring at a
