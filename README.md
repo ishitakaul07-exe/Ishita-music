@@ -3,7 +3,7 @@
 A Telegram music bot that plays songs into group voice chats. It is one program: the bot, the playback engine and the downloader all run in a single process, so there is no separate playback API to host. Songs are found and downloaded with yt-dlp.
 
 <p align="center">    
-  <img src="internal/assets/dp-1.jpg" alt="KustMusic" width="320">    
+<img src="internal/assets/dp-1.jpg" alt="Ishita Music" width="320">    
 </p>  Features  - Play from YouTube by name or link
 - Player card with a live progress bar and Skip, Pause, Resume and Stop buttons
 - Queue, skip, clear, and a pre-download of the next queued song
@@ -85,14 +85,14 @@ BOT_TOKEN, API_ID, API_HASH, ASSISTANT_SESSION	required	See above
 OWNER_ID	none	Your Telegram user id. Enables owner-only commands
 WEBHOOK_URL	empty	Public https://.../webhook. Empty means polling
 PORT	8000	Port the bot listens on
-MONGO_URI, MONGO_DB	none, kustmusic	Turns on playlists, premium users, broadcast and /clone
+MONGO_URI, MONGO_DB    none, ishitamusic    Turns on playlists, premium users, broadcast and /clone
 COOKIES, COOKIES_FILE	none	YouTube cookies
 YTDLP_ARGS	none	Extra yt-dlp flags, for example --proxy http://host:port
 CACHE_MAX_MB	512	Downloaded audio kept on disk before the oldest is deleted
 IDLE_GROUP_LEAVE_SECONDS	259200	The assistant leaves a group with no plays for this long. 0 never leaves
 ASSISTANT_NAME	none	Display name set on the assistant account. Empty leaves it alone
 COMMUNITY_URL, SUPPORT_URL, UPDATES_URL, GITHUB_URL, SUPPORT_USERNAME	project defaults	Links behind the bot's buttons
-PROMO_ENABLED	off	true lets the bot post an occasional "add me to your group" note
+PROMO_ENABLED    false    Set to true to enable occasional "add me to your group" messages
 
 Commands
 
