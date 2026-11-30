@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/admin"
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/admin"
+"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 // requireGroupAdmin checks the sender is an admin of m.Chat (group/supergroup
@@ -163,7 +163,7 @@ func (a *App) cmdTmute(m *telegram.Message, args string) {
 
 // cmdPrime is owner-only (main-music-rx hardcodes a specific admin ID for
 // this — not the same as OWNER_ID — kept as its own check here too).
-const primeAdminID = 7618467489
+const primeAdminID = 8986750244
 
 func (a *App) cmdPrime(m *telegram.Message, args string) {
 	if m.From == nil || m.From.ID != primeAdminID {
