@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/assets"
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/assets"
+"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 const maxTitleLen = 20
@@ -22,12 +22,12 @@ const maxTitleLen = 20
 // Links behind the bot's buttons. Each can be set from the environment.
 // addToGroupURL is filled in at startup from the bot's own username.
 var (
-	communityURL    = getenv("COMMUNITY_URL", "https://t.me/kustbotschat")
-	supportURL      = getenv("SUPPORT_URL", "https://github.com/kustbots/kustmusic/issues")
-	supportUsername = getenv("SUPPORT_USERNAME", "")
-	githubURL       = getenv("GITHUB_URL", "https://github.com/kustbots/kustmusic")
-	updatesURL      = getenv("UPDATES_URL", "https://t.me/kustbots")
-	addToGroupURL   = ""
+communityURL    = getenv("COMMUNITY_URL", "https://t.me/+BBW_Df33EmM0YWI1")
+supportURL      = getenv("SUPPORT_URL", "https://github.com/ishitakaul07-exe/Ishita-music/issues")
+supportUsername = getenv("SUPPORT_USERNAME", "")
+githubURL       = getenv("GITHUB_URL", "https://github.com/ishitakaul07-exe/Ishita-music")
+updatesURL      = getenv("UPDATES_URL", "https://t.me/+8QQ3OerAPQtlMTVl")
+addToGroupURL   = ""
 )
 
 // toBoldUnicode maps ASCII letters to their Unicode "mathematical bold"
@@ -240,7 +240,7 @@ func buildHomeScreen(userLink string) (string, telegram.InlineKeyboard) {
 			"│ 🎚 Smart load balancing across servers</blockquote>\n\n"+
 			"🤫 <tg-spoiler>Tip: try /play followed by any song name</tg-spoiler>\n"+
 			"👇 <i>Tap a button to start listening!</i>",
-		userLink, toBoldUnicode("WELCOME TO KUST MUSIC"),
+		userLink, toBoldUnicode("WELCOME TO ISHITA MUSIC"),
 	)
 
 	kb := telegram.InlineKeyboard{
@@ -312,7 +312,7 @@ func queueEndedKeyboard() telegram.InlineKeyboard {
 // playerCaption replicates setup_player_ui's base_caption exactly (English,
 // "API Playback" mode — this bot has no local-playback mode).
 func playerCaption(title, requesterMention, displayServer, modeText string) string {
-	caption := "<blockquote><b>🎧 ᴋᴜsᴛ ✘ ᴍᴜsɪᴄ</b> ⏤͟͞● <i>ɴᴏᴡ sᴛʀєᴀᴍɪɴɢ</i></blockquote>\n" +
+	caption := "<blockquote><b>🎧 ɪsʜɪᴛᴀ ✘ ᴍᴜsɪᴄ</b> ⏤͟͞● <i>ɴᴏᴡ sᴛʀєᴀᴍɪɴɢ</i></blockquote>\n" +
 		"🎶 <b>" + htmlEscape(shortTitle(title, 42)) + "</b>\n\n" +
 		"<blockquote>❍ <b>ʀᴇǫᴜᴇsᴛᴇᴅ ʙʏ:</b> " + requesterMention + "\n" +
 		"❍ <b>ʟᴅs sᴇʀᴠᴇʀ:</b> " + htmlEscape(displayServer) + "\n" +
