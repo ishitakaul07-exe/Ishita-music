@@ -8,9 +8,9 @@ import (
 
 	"go.mongodb.org/mongo-driver/bson/primitive"
 
-	"github.com/kustbots/kustmusic/internal/queue"
-	"github.com/kustbots/kustmusic/internal/store"
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/queue"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/store"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 const playlistPageSize = 10
