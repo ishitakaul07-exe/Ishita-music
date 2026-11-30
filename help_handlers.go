@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
 
 // The help menu, ported from the Python bot's show_help / help_music /
