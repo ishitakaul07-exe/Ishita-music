@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/core/ytdlp"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/core/ytdlp"
 )
 
 type Client struct {
