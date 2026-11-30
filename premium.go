@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/store"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/store"
 )
 
 // premiumCache mirrors main-music-rx's in-memory premium_users dict,
