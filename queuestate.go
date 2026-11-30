@@ -4,11 +4,10 @@ import (
 	"context"
 	"time"
 
-	"github.com/kustbots/kustmusic/internal/queue"
-	"github.com/kustbots/kustmusic/internal/store"
-	"github.com/kustbots/kustmusic/internal/telegram"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/queue"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/store"
+	"github.com/ishitakaul07-exe/Ishita-music/internal/telegram"
 )
-
 // Heroku sends SIGTERM and then waits — 30 seconds on the common dyno
 // types — before killing the process. Writing a few hundred queues to
 // Mongo takes well under a second, so this budget is generous; it exists
