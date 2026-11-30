@@ -79,7 +79,7 @@ func Load() Config {
 		CacheMaxBytes: int64(mustAtoi(getenv("CACHE_MAX_MB", "512"))) << 20,
 
 		MongoURI: os.Getenv("MONGO_URI"),
-		MongoDB:  getenv("MONGO_DB", "kustmusic"),
+		MongoDB: getenv("MONGO_DB", "ishitamusic"),
 		Port:     getenv("PLAYER_PORT", "8081"),
 	}
 }
